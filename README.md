@@ -22,30 +22,29 @@
 
 ### About Me / 关于我
 
-> Exploring the intersection of **AI** and **Security** — turning ideas into practical **AI Agents**, **automation workflows**, and **security-minded tools**.  
-> 专注 **AI 与安全** 方向，热衷于构建实用的 **AI 智能体**、**自动化效率工具**，让复杂的事情变得优雅可控。
+> Exploring the intersection of **AI** and **Security** —<br />
+> turning ideas into practical **AI Agents** & **automation tools**.<br />
+> 专注 **AI 与安全** 方向，热衷于构建实用的 **AI 智能体** 与 **自动化效率工具**，让复杂的事情变得优雅可控。
 
 ---
 
 ### Featured Projects / 精选项目
 
-<div align="center">
-
-<a href="https://github.com/77YoungK/Clean-My-Photos">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=77YoungK&repo=Clean-My-Photos&bg_color=061124&title_color=7CE8FF&text_color=C9DDF5&icon_color=00A8FF&border_color=11468F&border_radius=6" alt="Clean-My-Photos" />
-</a>
-<a href="https://github.com/77YoungK/HelloBoss">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=77YoungK&repo=HelloBoss&bg_color=061124&title_color=7CE8FF&text_color=C9DDF5&icon_color=00A8FF&border_color=11468F&border_radius=6" alt="HelloBoss" />
-</a>
-
-<a href="https://github.com/77YoungK/BossHunter-YK">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=77YoungK&repo=BossHunter-YK&bg_color=061124&title_color=7CE8FF&text_color=C9DDF5&icon_color=00A8FF&border_color=11468F&border_radius=6" alt="BossHunter-YK" />
-</a>
-<a href="https://github.com/77YoungK/EasySave">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=77YoungK&repo=EasySave&bg_color=061124&title_color=7CE8FF&text_color=C9DDF5&icon_color=00A8FF&border_color=11468F&border_radius=6" alt="EasySave" />
-</a>
-
-</div>
+<p align="center">
+  <a href="https://github.com/77YoungK/Clean-My-Photos">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=77YoungK&repo=Clean-My-Photos&description_lines_count=2&bg_color=061124&title_color=7CE8FF&text_color=C9DDF5&icon_color=00A8FF&border_color=11468F&border_radius=6" alt="Clean-My-Photos" />
+  </a>
+  <a href="https://github.com/77YoungK/HelloBoss">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=77YoungK&repo=HelloBoss&description_lines_count=2&bg_color=061124&title_color=7CE8FF&text_color=C9DDF5&icon_color=00A8FF&border_color=11468F&border_radius=6" alt="HelloBoss" />
+  </a>
+  <br />
+  <a href="https://github.com/77YoungK/BossHunter-YK">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=77YoungK&repo=BossHunter-YK&description_lines_count=2&bg_color=061124&title_color=7CE8FF&text_color=C9DDF5&icon_color=00A8FF&border_color=11468F&border_radius=6" alt="BossHunter-YK" />
+  </a>
+  <a href="https://github.com/77YoungK/EasySave">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=77YoungK&repo=EasySave&description_lines_count=2&bg_color=061124&title_color=7CE8FF&text_color=C9DDF5&icon_color=00A8FF&border_color=11468F&border_radius=6" alt="EasySave" />
+  </a>
+</p>
 
 ---
 
@@ -67,12 +66,12 @@
 ### Telemetry / 数据概览
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=77YoungK&show_icons=true&bg_color=061124&title_color=7CE8FF&text_color=C9DDF5&icon_color=00A8FF&border_color=11468F&border_radius=6&count_private=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=77YoungK&layout=compact&bg_color=061124&title_color=7CE8FF&text_color=C9DDF5&border_color=11468F&border_radius=6" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=77YoungK&show_icons=true&bg_color=061124&title_color=7CE8FF&text_color=C9DDF5&icon_color=00A8FF&border_color=11468F&border_radius=6&count_private=true&v=20261224" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=77YoungK&layout=compact&bg_color=061124&title_color=7CE8FF&text_color=C9DDF5&border_color=11468F&border_radius=6&v=20261224" alt="Top Languages" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=77YoungK&background=061124&border=11468F&stroke=11468F&ring=00A8FF&fire=7CE8FF&currStreakLabel=7CE8FF&sideLabels=C9DDF5&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=5C88B8&border_radius=6" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=77YoungK&background=061124&border=11468F&stroke=11468F&ring=00A8FF&fire=7CE8FF&currStreakLabel=7CE8FF&sideLabels=C9DDF5&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=5C88B8&border_radius=6&v=20261224" alt="GitHub Streak" />
 </div>
 
 ---
