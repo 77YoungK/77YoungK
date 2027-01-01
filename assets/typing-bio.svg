@@ -1,0 +1,22 @@
+<svg width="700" height="32" viewBox="0 0 700 32" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Typing Bio">
+  <style>
+    .bio { font: 500 15px 'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'PingFang SC', monospace; fill: #7CE8FF; }
+  </style>
+  <g>
+    <text x="350" y="21" text-anchor="middle" class="bio" opacity="1">Hi, I&#x27;m 77YoungK — AI &amp; Security Builder
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite"
+               values="1;1;0;0;0;0;0;0;1"
+               keyTimes="0;0.28;0.33;0.34;0.66;0.67;0.96;0.99;1"/>
+    </text>
+    <text x="350" y="21" text-anchor="middle" class="bio" opacity="0">AI 与安全 · 探索智能体与自动化工具
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite"
+               values="0;0;1;1;0;0;0"
+               keyTimes="0;0.33;0.37;0.61;0.66;0.99;1"/>
+    </text>
+    <text x="350" y="21" text-anchor="middle" class="bio" opacity="0">01000001 01001001 · 01010011 01000101 01000011
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite"
+               values="0;0;1;1;0;0"
+               keyTimes="0;0.66;0.70;0.94;0.99;1"/>
+    </text>
+  </g>
+</svg>

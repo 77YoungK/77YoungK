@@ -4,17 +4,17 @@
 
 <br />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1200&color=7CE8FF&center=true&vCenter=true&width=700&height=32&lines=Hi%2C+I'm+77YoungK+%E2%80%94+AI+%26+Security+Builder;AI+%E4%B8%8E%E5%AE%89%E5%85%A8+%C2%B7+%E6%8E%A2%E7%B4%A2%E6%99%BA%E8%83%BD%E4%BD%93%E4%B8%8E%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E5%85%B7;01000001+01001001+%C2%B7+01010011+01000101+01000011" alt="Typing Bio" />
+<img src="./assets/typing-bio.svg" width="700" alt="Typing Bio" />
 
 <br />
 
 <a href="https://github.com/77YoungK">
-  <img src="https://img.shields.io/badge/GitHub-77YoungK-061124?style=for-the-badge&logo=github&logoColor=7CE8FF&labelColor=020814" alt="GitHub" />
+  <img src="./assets/badges/github.svg" height="28" alt="GitHub" />
 </a>
 <a href="mailto:YoungK77@foxmail.com">
-  <img src="https://img.shields.io/badge/Email-YoungK77%40foxmail.com-0D3B86?style=for-the-badge&logo=gmail&logoColor=FFFFFF&labelColor=020814" alt="Email" />
+  <img src="./assets/badges/email.svg" height="28" alt="Email" />
 </a>
-<img src="https://img.shields.io/badge/Focus-AI%20%26%20Security-11468F?style=for-the-badge&logo=shield&logoColor=7CE8FF&labelColor=020814" alt="Focus" />
+<img src="./assets/badges/focus.svg" height="28" alt="Focus: AI & Security" />
 
 </div>
 
@@ -32,17 +32,17 @@
 
 <p align="center">
   <a href="https://github.com/77YoungK/Clean-My-Photos">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=77YoungK&repo=Clean-My-Photos&description_lines_count=2&bg_color=061124&title_color=7CE8FF&text_color=C9DDF5&icon_color=00A8FF&border_color=11468F&border_radius=6" alt="Clean-My-Photos" />
+    <img width="48%" src="./assets/project-Clean-My-Photos.svg" alt="Clean-My-Photos" />
   </a>
   <a href="https://github.com/77YoungK/HelloBoss">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=77YoungK&repo=HelloBoss&description_lines_count=2&bg_color=061124&title_color=7CE8FF&text_color=C9DDF5&icon_color=00A8FF&border_color=11468F&border_radius=6" alt="HelloBoss" />
+    <img width="48%" src="./assets/project-HelloBoss.svg" alt="HelloBoss" />
   </a>
   <br />
   <a href="https://github.com/77YoungK/BossHunter-YK">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=77YoungK&repo=BossHunter-YK&description_lines_count=2&bg_color=061124&title_color=7CE8FF&text_color=C9DDF5&icon_color=00A8FF&border_color=11468F&border_radius=6" alt="BossHunter-YK" />
+    <img width="48%" src="./assets/project-BossHunter-YK.svg" alt="BossHunter-YK" />
   </a>
   <a href="https://github.com/77YoungK/EasySave">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=77YoungK&repo=EasySave&description_lines_count=2&bg_color=061124&title_color=7CE8FF&text_color=C9DDF5&icon_color=00A8FF&border_color=11468F&border_radius=6" alt="EasySave" />
+    <img width="48%" src="./assets/project-EasySave.svg" alt="EasySave" />
   </a>
 </p>
 
@@ -52,12 +52,12 @@
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Python-061124?style=for-the-badge&logo=python&logoColor=7CE8FF" alt="Python" />
-<img src="https://img.shields.io/badge/AI_Agent-061124?style=for-the-badge&logo=openai&logoColor=7CE8FF" alt="AI Agent" />
-<img src="https://img.shields.io/badge/Security-061124?style=for-the-badge&logo=hackthebox&logoColor=7CE8FF" alt="Security" />
-<img src="https://img.shields.io/badge/Automation-061124?style=for-the-badge&logo=githubactions&logoColor=7CE8FF" alt="Automation" />
-<img src="https://img.shields.io/badge/Git-061124?style=for-the-badge&logo=git&logoColor=7CE8FF" alt="Git" />
-<img src="https://img.shields.io/badge/macOS-061124?style=for-the-badge&logo=apple&logoColor=7CE8FF" alt="macOS" />
+<img src="./assets/badges/python.svg" height="28" alt="Python" />
+<img src="./assets/badges/ai-agent.svg" height="28" alt="AI Agent" />
+<img src="./assets/badges/security.svg" height="28" alt="Security" />
+<img src="./assets/badges/automation.svg" height="28" alt="Automation" />
+<img src="./assets/badges/git.svg" height="28" alt="Git" />
+<img src="./assets/badges/macos.svg" height="28" alt="macOS" />
 
 </div>
 
@@ -66,12 +66,12 @@
 ### Telemetry / 数据概览
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=77YoungK&show_icons=true&bg_color=061124&title_color=7CE8FF&text_color=C9DDF5&icon_color=00A8FF&border_color=11468F&border_radius=6&count_private=true&v=20261224" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=77YoungK&layout=compact&bg_color=061124&title_color=7CE8FF&text_color=C9DDF5&border_color=11468F&border_radius=6&v=20261224" alt="Top Languages" />
+  <img height="165" src="./assets/stats.svg" alt="GitHub Stats" />
+  <img height="165" src="./assets/top-langs.svg" alt="Top Languages" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=77YoungK&background=061124&border=11468F&stroke=11468F&ring=00A8FF&fire=7CE8FF&currStreakLabel=7CE8FF&sideLabels=C9DDF5&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=5C88B8&border_radius=6&v=20261224" alt="GitHub Streak" />
+  <img src="./assets/streak.svg" alt="GitHub Streak" />
 </div>
 
 ---
@@ -89,4 +89,4 @@ If you'd like to collaborate or chat about **AI & Security**, feel free to reach
 
 <br />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020814,45:0D3B86,100:00A8FF&height=85&section=footer" width="100%" alt="Footer Wave" />
+<img src="./assets/footer-wave.svg" width="100%" alt="Footer Wave" />

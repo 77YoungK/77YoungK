@@ -1,0 +1,14 @@
+<svg width="266" height="28" viewBox="0 0 266 28" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="EMAIL: YOUNGK77@FOXMAIL.COM">
+  <defs>
+    <clipPath id="badge-clip">
+      <rect width="266" height="28" rx="3"/>
+    </clipPath>
+  </defs>
+  <style>
+    .lbl { font: 600 10.5px Verdana, Geneva, 'DejaVu Sans', sans-serif; fill: #FFFFFF; letter-spacing: 0.9px; }
+    .msg { font: 700 10.5px Verdana, Geneva, 'DejaVu Sans', sans-serif; fill: #FFFFFF; letter-spacing: 0.9px; }
+  </style>
+  <g clip-path="url(#badge-clip)">
+    <rect width="78" height="28" fill="#020814"/><rect x="78" width="188" height="28" fill="#0D3B86"/><svg x="10" y="7" width="14" height="14" viewBox="0 0 16 16" fill="#FFFFFF"><path d="M1.5 3h13a1.5 1.5 0 0 1 1.5 1.5v7A1.5 1.5 0 0 1 14.5 13h-13A1.5 1.5 0 0 1 0 11.5v-7A1.5 1.5 0 0 1 1.5 3Zm0 1.8V5l6.5 4 6.5-4v-.2a.3.3 0 0 0-.3-.3H1.8a.3.3 0 0 0-.3.3Zm13 6.7V6.6l-6.1 3.76a.75.75 0 0 1-.8 0L1.5 6.6v4.9c0 .17.13.3.3.3h12.4a.3.3 0 0 0 .3-.3Z"/></svg><text x="49.0" y="18" text-anchor="middle" class="lbl">EMAIL</text><text x="172.0" y="18" text-anchor="middle" class="msg">YOUNGK77@FOXMAIL.COM</text>
+  </g>
+</svg>

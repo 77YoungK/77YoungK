@@ -1,0 +1,14 @@
+<svg width="91" height="28" viewBox="0 0 91 28" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="PYTHON">
+  <defs>
+    <clipPath id="badge-clip">
+      <rect width="91" height="28" rx="3"/>
+    </clipPath>
+  </defs>
+  <style>
+    .lbl { font: 600 10.5px Verdana, Geneva, 'DejaVu Sans', sans-serif; fill: #FFFFFF; letter-spacing: 0.9px; }
+    .msg { font: 700 10.5px Verdana, Geneva, 'DejaVu Sans', sans-serif; fill: #FFFFFF; letter-spacing: 0.9px; }
+  </style>
+  <g clip-path="url(#badge-clip)">
+    <rect width="91" height="28" fill="#061124"/><rect x="0.5" y="0.5" rx="3" width="90" height="27" fill="none" stroke="#11468F" stroke-width="0.9"/><svg x="10" y="7" width="14" height="14" viewBox="0 0 16 16" fill="#7CE8FF"><path d="M7.93 1C4.55 1 4.76 2.46 4.76 2.46l.01 1.52h3.23v.46H3.48S1 4.16 1 7.59c0 3.43 2.16 3.31 2.16 3.31h1.29V9.3s-.07-2.16 2.12-2.16h3.65s2.05.03 2.05-1.98V2.98S12.58 1 7.93 1ZM6.17 2.15a.67.67 0 1 1 0 1.34.67.67 0 0 1 0-1.34ZM8.07 15c3.38 0 3.17-1.46 3.17-1.46l-.01-1.52H8v-.46h4.52S15 11.84 15 8.41c0-3.43-2.16-3.31-2.16-3.31h-1.29v1.6s.07 2.16-2.12 2.16H5.78s-2.05-.03-2.05 1.98v2.18S3.42 15 8.07 15Zm1.76-1.15a.67.67 0 1 1 0-1.34.67.67 0 0 1 0 1.34Z"/></svg><text x="56.0" y="18" text-anchor="middle" class="msg">PYTHON</text>
+  </g>
+</svg>

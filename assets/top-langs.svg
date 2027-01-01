@@ -1,0 +1,20 @@
+<svg width="330" height="165" viewBox="0 0 330 165" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Most Used Languages">
+  <defs>
+    <clipPath id="lang-bar-clip">
+      <rect x="24" y="52" width="282" height="10" rx="5"/>
+    </clipPath>
+  </defs>
+  <style>
+    .title { font: 600 16px 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Ubuntu, sans-serif; fill: #7CE8FF; }
+    .lang-name { font: 500 12px 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Ubuntu, sans-serif; fill: #C9DDF5; }
+    .lang-pct { font: 600 11.5px 'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'PingFang SC', monospace; fill: #5C88B8; }
+  </style>
+  <rect x="0.5" y="0.5" rx="6" width="329" height="164" fill="#061124" stroke="#11468F" stroke-width="1"/>
+  <text x="24" y="30" class="title">Most Used Languages</text>
+  <line x1="24" y1="39" x2="306" y2="39" stroke="#11468F" stroke-width="0.6" opacity="0.65"/>
+  <rect x="24" y="52" width="282" height="10" rx="5" fill="#11468F" opacity="0.3"/>
+  <g clip-path="url(#lang-bar-clip)">
+    <rect x="24.00" y="52" width="235.03" height="10" fill="#3572A5"/><rect x="259.03" y="52" width="32.91" height="10" fill="#3178c6"/><rect x="291.95" y="52" width="7.67" height="10" fill="#e34c26"/><rect x="299.62" y="52" width="4.22" height="10" fill="#f1e05a"/><rect x="303.83" y="52" width="2.00" height="10" fill="#89e051"/><rect x="305.83" y="52" width="2.00" height="10" fill="#F05138"/>
+  </g>
+  <g transform="translate(24, 84)"><circle cx="5" cy="-4" r="4.5" fill="#3572A5"/><text x="15" y="0" class="lang-name">Python</text><text x="132" y="0" class="lang-pct" text-anchor="end">83.3%</text></g><g transform="translate(174, 84)"><circle cx="5" cy="-4" r="4.5" fill="#3178c6"/><text x="15" y="0" class="lang-name">TypeScript</text><text x="132" y="0" class="lang-pct" text-anchor="end">11.7%</text></g><g transform="translate(24, 108)"><circle cx="5" cy="-4" r="4.5" fill="#e34c26"/><text x="15" y="0" class="lang-name">HTML</text><text x="132" y="0" class="lang-pct" text-anchor="end">2.7%</text></g><g transform="translate(174, 108)"><circle cx="5" cy="-4" r="4.5" fill="#f1e05a"/><text x="15" y="0" class="lang-name">JavaScript</text><text x="132" y="0" class="lang-pct" text-anchor="end">1.5%</text></g><g transform="translate(24, 132)"><circle cx="5" cy="-4" r="4.5" fill="#89e051"/><text x="15" y="0" class="lang-name">Shell</text><text x="132" y="0" class="lang-pct" text-anchor="end">0.5%</text></g><g transform="translate(174, 132)"><circle cx="5" cy="-4" r="4.5" fill="#F05138"/><text x="15" y="0" class="lang-name">Swift</text><text x="132" y="0" class="lang-pct" text-anchor="end">0.3%</text></g>
+</svg>

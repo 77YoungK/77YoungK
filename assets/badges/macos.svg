@@ -1,0 +1,14 @@
+<svg width="83" height="28" viewBox="0 0 83 28" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="MACOS">
+  <defs>
+    <clipPath id="badge-clip">
+      <rect width="83" height="28" rx="3"/>
+    </clipPath>
+  </defs>
+  <style>
+    .lbl { font: 600 10.5px Verdana, Geneva, 'DejaVu Sans', sans-serif; fill: #FFFFFF; letter-spacing: 0.9px; }
+    .msg { font: 700 10.5px Verdana, Geneva, 'DejaVu Sans', sans-serif; fill: #FFFFFF; letter-spacing: 0.9px; }
+  </style>
+  <g clip-path="url(#badge-clip)">
+    <rect width="83" height="28" fill="#061124"/><rect x="0.5" y="0.5" rx="3" width="82" height="27" fill="none" stroke="#11468F" stroke-width="0.9"/><svg x="10" y="7" width="14" height="14" viewBox="0 0 16 16" fill="#7CE8FF"><path d="M11.6 8.3c0-1.8 1.45-2.7 1.52-2.75-.83-1.22-2.12-1.38-2.58-1.4-1.1-.11-2.14.65-2.7.65-.56 0-1.41-.63-2.32-.61-1.2.02-2.3.7-2.92 1.77-1.24 2.15-.32 5.34.9 7.09.59.86 1.3 1.82 2.23 1.78.9-.03 1.23-.58 2.31-.58s1.38.58 2.33.56c.96-.02 1.57-.87 2.15-1.73.68-.99.96-1.95.98-2-.02-.01-1.9-.73-1.9-2.88ZM9.82 3.05c.49-.6.82-1.42.73-2.25-.71.03-1.57.47-2.08 1.07-.45.53-.85 1.37-.74 2.18.79.06 1.6-.4 2.09-1Z"/></svg><text x="52.0" y="18" text-anchor="middle" class="msg">MACOS</text>
+  </g>
+</svg>

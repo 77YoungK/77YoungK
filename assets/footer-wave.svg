@@ -1,0 +1,13 @@
+<svg width="854" height="85" viewBox="0 0 854 85" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" role="img" aria-label="Footer Wave">
+  <defs>
+    <linearGradient id="wave-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#020814"/>
+      <stop offset="45%" stop-color="#0D3B86"/>
+      <stop offset="100%" stop-color="#00A8FF"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(0, 85) scale(1, -1)">
+    <path d="M0,0 L854,0 L854,48 C710,82 560,22 427,48 C294,74 144,24 0,52 Z" fill="url(#wave-grad)" opacity="0.55"/>
+    <path d="M0,0 L854,0 L854,36 C690,68 530,12 380,40 C230,68 110,16 0,40 Z" fill="url(#wave-grad)" opacity="0.9"/>
+  </g>
+</svg>
